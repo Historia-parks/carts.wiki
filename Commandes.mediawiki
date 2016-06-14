@@ -1,0 +1,15 @@
+/hpc reload -- reload complet du plugin
+
+/hpc on -- démarrage manuel du plugin
+
+/hpc off -- arret manuel du plugin
+
+/hpc train create (nombre de wagon) -- création d'un train avec nombre de wagon
+
+/hpc train delete -- destruction du train le plus proche 
+
+/hpc rg create (nom de la région) -- créer une région
+
+/hpc rg delete (nom de la région) -- supprime une région 
+
+/hpc rg (nom de la région) event (nom de l'event) -- fais une action dans la zonne désigner 
